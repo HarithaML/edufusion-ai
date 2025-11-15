@@ -1,0 +1,372 @@
+[2025-11-12 16:24:12] [INFO] - Loaded 5 pages from Physics_Math_Biology_Chemistry.pdf
+[2025-11-12 16:25:09] [INFO] - Loaded 5 pages from sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-12 16:25:49] [INFO] - Loaded 5 pages from sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-12 16:26:43] [INFO] - Loaded 5 pages from sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-12 22:16:19] [INFO] - Loaded 5 pages 
+[2025-11-12 22:25:24] [INFO] - Loaded 5 pages 
+[2025-11-12 22:25:24] [INFO] - Loaded 5 pages 
+[2025-11-12 22:25:24] [INFO] - Splitted documents into 4
+[2025-11-12 22:26:32] [INFO] - Loaded 5 pages 
+[2025-11-12 22:26:32] [INFO] - Loaded 5 pages 
+[2025-11-12 22:26:32] [INFO] - Splitted documents into 4
+[2025-11-12 22:27:18] [INFO] - Loaded 5 pages 
+[2025-11-12 22:27:18] [INFO] - Loaded 5 pages 
+[2025-11-12 22:27:18] [INFO] - Splitted documents into 4
+[2025-11-12 22:28:52] [INFO] - Loaded 5 pages 
+[2025-11-12 22:28:52] [INFO] - Splitted documents into 4
+[2025-11-12 22:29:11] [INFO] - Loaded 5 pages 
+[2025-11-12 22:29:11] [INFO] - Splitted documents into 4 chunks
+[2025-11-12 22:29:26] [INFO] - Loaded 5 pages 
+[2025-11-12 22:29:26] [INFO] - Splitted documents into 9 chunks
+[2025-11-12 22:29:35] [INFO] - Loaded 5 pages 
+[2025-11-12 22:29:35] [INFO] - Splitted documents into 22 chunks
+[2025-11-12 22:42:44] [INFO] - Loaded 5 pages 
+[2025-11-12 22:42:44] [INFO] - Splitted documents into 22 chunks
+[2025-11-12 22:42:44] [INFO] - Initialized Nomic embedding model via Ollama.
+[2025-11-12 22:42:45] [INFO] - Created FAISS vector store with 22 chunks.
+[2025-11-12 22:42:45] [INFO] - Saved FAISS index to vector_store/faiss_index.
+[2025-11-13 12:06:53] [INFO] - Loaded 5 pages from sample PDF
+[2025-11-13 12:06:53] [INFO] - Splitted documents into 22 chunks
+[2025-11-13 12:06:53] [INFO] - Initialized Nomic embedding model via Ollama.
+[2025-11-13 12:06:55] [INFO] - Created FAISS vector store with 22 chunks.
+[2025-11-13 12:06:55] [INFO] - Saved FAISS index to vector_store/faiss_index.
+[2025-11-13 12:07:46] [INFO] - Answer: This document appears to be a collection of notes or definitions related to biology (human anatomy) and chemistry. Specifically, it covers:
+
+1. The circulatory system in human anatomy
+2. Newton's Third Law, which states that for every action, there is an equal and opposite reaction
+3. The three main states of matter in chemistry:
+	* Solid: particles are closely packed, have a definite shape and volume
+
+Additionally, the document includes some mathematical symbols (≠, √, ±) and mentions Newton's Second Law, which relates to force, mass, and acceleration.
+[2025-11-13 12:07:46] [INFO] - Sources: ['sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf']
+[2025-11-13 12:22:06] [INFO] - Loaded 5 pages from sample PDF
+[2025-11-13 12:22:06] [INFO] - Splitted documents into 22 chunks
+[2025-11-13 12:22:06] [INFO] - Initialized Nomic embedding model via Ollama.
+[2025-11-13 12:22:07] [INFO] - Created FAISS vector store with 22 chunks.
+[2025-11-13 12:22:07] [INFO] - Saved FAISS index to vector_store/faiss_index.
+[2025-11-13 12:22:56] [INFO] - Answer: This document appears to be a collection of notes or definitions related to biology (human anatomy) and chemistry. Specifically, it covers:
+
+1. The circulatory system in human anatomy
+2. Newton's Third Law, which states that for every action, there is an equal and opposite reaction
+3. The three main states of matter in chemistry:
+	* Solid: particles are closely packed, have a definite shape and volume
+
+Additionally, the document includes some mathematical symbols (≠, √, ±) and mentions Newton's Second Law, which relates to force, mass, and acceleration.
+[2025-11-13 12:22:56] [INFO] - Sources: ['sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf']
+[2025-11-13 12:23:56] [INFO] - Step 1: Creating a sample PDF for testing...
+[2025-11-13 12:23:56] [INFO] - Step 2: Loading the PDF using pdf_loader...
+[2025-11-13 12:23:56] [INFO] - Loaded 5 pages from sample PDF
+[2025-11-13 12:23:56] [INFO] - Step 3: Loading PDF using PyPDFLoader for sanity check...
+[2025-11-13 12:23:56] [INFO] - Step 4: Splitting documents into chunks...
+[2025-11-13 12:23:56] [INFO] - Splitted documents into 22 chunks
+[2025-11-13 12:23:56] [INFO] - Step 5: Creating FAISS vector store with embeddings...
+[2025-11-13 12:23:56] [INFO] - Initialized Nomic embedding model via Ollama.
+[2025-11-13 12:23:56] [INFO] - Created FAISS vector store with 22 chunks.
+[2025-11-13 12:23:56] [INFO] - Saved FAISS index to vector_store/faiss_index.
+[2025-11-13 12:23:56] [INFO] - Step 6: Asking a sample question about the PDF...
+[2025-11-13 12:23:56] [INFO] - Converting vectorstore to retriever...
+[2025-11-13 12:23:56] [INFO] - Initializing ChatOllama LLM...
+[2025-11-13 12:23:56] [INFO] - Creating RetrievalQA chain...
+[2025-11-13 12:23:56] [INFO] - Running query through QA chain...
+[2025-11-13 12:24:19] [INFO] - Query processed successfully.
+[2025-11-13 12:24:19] [INFO] - Step 7: Verifying the answer...
+[2025-11-13 12:24:19] [INFO] - Step 8: Test output - Answer: This document appears to be a collection of notes or definitions related to biology (human anatomy) and chemistry. Specifically, it covers:
+
+1. The circulatory system in human anatomy
+2. Newton's Third Law, which states that for every action, there is an equal and opposite reaction
+3. The three main states of matter in chemistry:
+	* Solid: particles are closely packed, have a definite shape and volume
+
+Additionally, the document includes some mathematical symbols (≠, √, ±) and mentions Newton's Second Law of Motion, which states that the force on an object is equal to its mass times its acceleration.
+[2025-11-13 12:24:19] [INFO] - Step 8: Test output - Sources: ['sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf']
+[2025-11-13 12:27:25] [INFO] [test_generate_answer.py] - Step 1: Creating a sample PDF for testing...
+[2025-11-13 12:27:25] [INFO] [test_generate_answer.py] - Step 2: Loading the PDF using pdf_loader...
+[2025-11-13 12:27:25] [INFO] [test_generate_answer.py] - Loaded 5 pages from sample PDF
+[2025-11-13 12:27:25] [INFO] [test_generate_answer.py] - Step 3: Loading PDF using PyPDFLoader for sanity check...
+[2025-11-13 12:27:25] [INFO] [test_generate_answer.py] - Step 4: Splitting documents into chunks...
+[2025-11-13 12:27:25] [INFO] [chunker.py] - Splitted documents into 22 chunks
+[2025-11-13 12:27:25] [INFO] [test_generate_answer.py] - Step 5: Creating FAISS vector store with embeddings...
+[2025-11-13 12:27:25] [INFO] [embedder.py] - Initialized Nomic embedding model via Ollama.
+[2025-11-13 12:27:26] [INFO] [embedder.py] - Created FAISS vector store with 22 chunks.
+[2025-11-13 12:27:26] [INFO] [embedder.py] - Saved FAISS index to vector_store/faiss_index.
+[2025-11-13 12:27:26] [INFO] [test_generate_answer.py] - Step 6: Asking a sample question about the PDF...
+[2025-11-13 12:27:26] [INFO] [generate_answer.py] - Converting vectorstore to retriever...
+[2025-11-13 12:27:26] [INFO] [generate_answer.py] - Initializing ChatOllama LLM...
+[2025-11-13 12:27:26] [INFO] [generate_answer.py] - Creating RetrievalQA chain...
+[2025-11-13 12:27:26] [INFO] [generate_answer.py] - Running query through QA chain...
+[2025-11-13 12:27:48] [INFO] [generate_answer.py] - Query processed successfully.
+[2025-11-13 12:27:48] [INFO] [test_generate_answer.py] - Step 7: Verifying the answer...
+[2025-11-13 12:27:48] [INFO] [test_generate_answer.py] - Step 8: Test output - Answer: This document appears to be a collection of notes or definitions related to biology (human anatomy) and chemistry. Specifically, it covers:
+
+1. The circulatory system in human anatomy
+2. Newton's Third Law, which states that for every action, there is an equal and opposite reaction
+3. The three main states of matter in chemistry:
+	* Solid: particles are closely packed, have a definite shape and volume
+
+Additionally, the document includes some mathematical symbols (≠, √, ±) and mentions Newton's Second Law of Motion, which states that the force on an object is equal to its mass times its acceleration.
+[2025-11-13 12:27:48] [INFO] [test_generate_answer.py] - Step 8: Test output - Sources: ['sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf']
+[2025-11-13 12:37:37] [INFO] [test_generate_answer.py] - Step 1: Creating a sample PDF for testing...
+[2025-11-13 12:37:37] [INFO] [test_generate_answer.py] - Step 2: Loading the PDF using pdf_loader...
+[2025-11-13 12:37:37] [INFO] [test_generate_answer.py] - Loaded 5 pages from sample PDF
+[2025-11-13 12:37:37] [INFO] [test_generate_answer.py] - Step 3: Loading PDF using PyPDFLoader for sanity check...
+[2025-11-13 12:37:37] [INFO] [test_generate_answer.py] - Step 4: Splitting documents into chunks...
+[2025-11-13 12:37:37] [INFO] [test_generate_answer.py] - Step 5: Creating FAISS vector store with embeddings...
+[2025-11-13 12:37:38] [INFO] [test_generate_answer.py] - Step 6: Asking a sample question about the PDF...
+[2025-11-13 12:38:25] [INFO] [test_generate_answer.py] - Step 7: Verifying the answer...
+[2025-11-13 12:38:25] [INFO] [test_generate_answer.py] - Step 8: Test output - Answer: This document appears to be a collection of notes or definitions related to biology (human anatomy) and chemistry. Specifically, it covers:
+
+1. The circulatory system in human anatomy
+2. Newton's Third Law, which states that for every action, there is an equal and opposite reaction
+3. The three main states of matter in chemistry:
+	* Solid: particles are closely packed, have a definite shape and volume
+
+Additionally, the document includes some mathematical symbols (≠, √, ±) and mentions Newton's Second Law, which relates to force, mass, and acceleration.
+[2025-11-13 12:38:25] [INFO] [test_generate_answer.py] - Step 8: Test output - Sources: ['sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf']
+[2025-11-13 12:44:57] [INFO] [test_generate_answer.py] - Step 1: Creating a sample PDF for testing...
+[2025-11-13 12:44:57] [INFO] [test_generate_answer.py] - Step 2: Loading the PDF using pdf_loader...
+[2025-11-13 12:44:57] [INFO] [test_generate_answer.py] - Output: Loaded 5 pages from sample PDF
+[2025-11-13 12:44:57] [INFO] [test_generate_answer.py] - Step 3: Loading PDF using PyPDFLoader for sanity check...
+[2025-11-13 12:44:57] [INFO] [test_generate_answer.py] - Output: Loaded 5 documents 
+[2025-11-13 12:44:57] [INFO] [test_generate_answer.py] - Step 4: Splitting documents into chunks...
+[2025-11-13 12:44:57] [INFO] [test_generate_answer.py] - Output: Created 22 chunks
+[2025-11-13 12:44:57] [INFO] [test_generate_answer.py] - Step 5: Creating FAISS vector store with embeddings...
+[2025-11-13 12:44:58] [INFO] [test_generate_answer.py] - Output: created vector store in FAISS
+[2025-11-13 12:44:58] [INFO] [test_generate_answer.py] - Step 6: Asking a sample question about the PDF...
+[2025-11-13 12:45:43] [INFO] [test_generate_answer.py] -  output - Answer: This document appears to be a collection of notes or definitions related to biology (human anatomy) and chemistry. Specifically, it covers:
+
+1. The circulatory system in human anatomy
+2. Newton's Third Law, which states that for every action, there is an equal and opposite reaction
+3. The three main states of matter in chemistry:
+	* Solid: particles are closely packed, have a definite shape and volume
+
+Additionally, the document includes some mathematical symbols (≠, √, ±) and mentions Newton's Second Law, which relates to force, mass, and acceleration.
+[2025-11-13 12:45:43] [INFO] [test_generate_answer.py] -  output - Sources: ['sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf']
+[2025-11-13 12:49:28] [INFO] [test_generate_answer.py] - Step 1: Creating a sample PDF for testing...
+[2025-11-13 12:49:28] [INFO] [test_generate_answer.py] - Step 2: Loading the PDF using pdf_loader...
+[2025-11-13 12:49:28] [INFO] [test_generate_answer.py] - Output: Loaded 5 pages from sample PDF
+[2025-11-13 12:49:28] [INFO] [test_generate_answer.py] - Step 3: Loading PDF using PyPDFLoader for sanity check...
+[2025-11-13 12:49:28] [INFO] [test_generate_answer.py] - Output: Loaded 5 documents 
+[2025-11-13 12:49:28] [INFO] [test_generate_answer.py] - Step 4: Splitting documents into chunks...
+[2025-11-13 12:49:28] [INFO] [test_generate_answer.py] - Output: Created 22 chunks
+[2025-11-13 12:49:28] [INFO] [test_generate_answer.py] - Step 5: Creating FAISS vector store with embeddings...
+[2025-11-13 12:49:29] [INFO] [test_generate_answer.py] - Output: created vector store in FAISS
+[2025-11-13 12:49:29] [INFO] [test_generate_answer.py] - Step 6: Asking a sample question about the PDF...
+[2025-11-13 12:49:58] [INFO] [test_generate_answer.py] -  output - Answer: This document appears to be a collection of notes or definitions related to biology (human anatomy) and chemistry. Specifically, it covers:
+
+1. The circulatory system in human anatomy
+2. Newton's Third Law, which states that for every action, there is an equal and opposite reaction
+3. The three main states of matter in chemistry:
+	* Solid: particles are closely packed, have a definite shape and volume
+
+Additionally, the document includes some mathematical symbols (≠, √, ±) and mentions Newton's Second Law of Motion, which states that the force on an object is equal to its mass times its acceleration.
+[2025-11-13 12:49:58] [INFO] [test_generate_answer.py] -  output - Sources: ['sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf']
+[2025-11-13 12:53:08] [INFO] [test_generate_answer.py:test_generate_answer] - Step 1: Creating a sample PDF for testing...
+[2025-11-13 12:53:08] [INFO] [test_generate_answer.py:test_generate_answer] - Step 2: Loading the PDF using pdf_loader...
+[2025-11-13 12:53:08] [INFO] [test_generate_answer.py:test_generate_answer] - Output:[36m Loaded 5 pages from sample PDF[0m 
+[2025-11-13 12:53:08] [INFO] [test_generate_answer.py:test_generate_answer] - Step 3: Loading PDF using PyPDFLoader for sanity check...
+[2025-11-13 12:53:08] [INFO] [test_generate_answer.py:test_generate_answer] - Output: [36mLoaded 5 documents [0m 
+[2025-11-13 12:53:08] [INFO] [test_generate_answer.py:test_generate_answer] - Step 4: Splitting documents into chunks...
+[2025-11-13 12:53:08] [INFO] [test_generate_answer.py:test_generate_answer] - Output: [36mCreated 22chunks[0m 
+[2025-11-13 12:53:08] [INFO] [test_generate_answer.py:test_generate_answer] - Step 5: Creating FAISS vector store with embeddings...
+[2025-11-13 12:53:09] [INFO] [test_generate_answer.py:test_generate_answer] - Output: [36mcreated vector store in FAISS[0m 
+[2025-11-13 12:53:09] [INFO] [test_generate_answer.py:test_generate_answer] - Step 6: Asking a sample question about the PDF...
+[2025-11-13 12:53:38] [INFO] [test_generate_answer.py:test_generate_answer] -  Output: [36m Answer: This document appears to be a collection of notes or definitions related to biology (human anatomy) and chemistry. Specifically, it covers:
+
+1. The circulatory system in human anatomy
+2. Newton's Third Law, which states that for every action, there is an equal and opposite reaction
+3. The three main states of matter in chemistry:
+	* Solid: particles are closely packed, have a definite shape and volume
+
+Additionally, the document includes some mathematical symbols (≠, √, ±) and mentions Newton's Second Law of Motion, which states that the force on an object is equal to its mass times its acceleration.[0m 
+[2025-11-13 12:53:38] [INFO] [test_generate_answer.py:test_generate_answer] -  Output: Sources: ['sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf']
+[2025-11-13 15:50:05] [INFO] [rag_pipeline.py:<module>] - Generated sample PDF at sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-13 15:50:06] [INFO] [load_pdf_node.py:load_pdf_node] - Loaded 5 pages from PDF: sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-13 15:50:06] [INFO] [rag_pipeline.py:<module>] - LangGraph output: loaded 5 documents
+[2025-11-13 22:45:50] [INFO] [rag_pipeline.py:<module>] - Generated sample PDF at sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-13 22:45:51] [INFO] [load_pdf_node.py:load_pdf_node] - Loaded 5 pages from PDF: sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-13 22:45:51] [INFO] [rag_pipeline.py:<module>] - LangGraph output: loaded 5 documents
+[2025-11-13 22:45:51] [INFO] [rag_pipeline.py:<module>] - LangGraph output: created 22 chunks
+[2025-11-13 22:47:38] [INFO] [rag_pipeline.py:<module>] - [Output]: Generated sample PDF at sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-13 22:47:38] [INFO] [load_pdf_node.py:load_pdf_node] - Loaded 5 pages from PDF: sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-13 22:47:38] [INFO] [rag_pipeline.py:<module>] - [Output]: loaded 5 documents
+[2025-11-13 22:47:38] [INFO] [rag_pipeline.py:<module>] - [Output]: created 22 chunks
+[2025-11-13 22:54:02] [INFO] [rag_pipeline.py:<module>] - [Output]: Generated sample PDF at sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-13 22:54:04] [INFO] [rag_pipeline.py:<module>] - [Output]: loaded 5 documents
+[2025-11-13 22:54:04] [INFO] [rag_pipeline.py:<module>] - [Output]: created 22 chunks
+[2025-11-13 22:54:04] [INFO] [rag_pipeline.py:<module>] - [Output]: vector store created: True
+[2025-11-13 22:56:51] [INFO] [rag_pipeline.py:<module>] - [Output]: Generated sample PDF at sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-13 22:58:12] [INFO] [rag_pipeline.py:<module>] - [Output]: Generated sample PDF at sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-13 22:58:31] [INFO] [rag_pipeline.py:<module>] - [Output]: loaded 5 documents
+[2025-11-13 22:58:31] [INFO] [rag_pipeline.py:<module>] - [Output]: created 22 chunks
+[2025-11-13 22:58:31] [INFO] [rag_pipeline.py:<module>] - [Output]: vector store created: True
+[2025-11-13 22:58:31] [INFO] [rag_pipeline.py:<module>] - [Output] answer: This PDF appears to be a collection of notes on biology (human anatomy) and physics, specifically focusing on Newton's laws and mathematical concepts such as factorization and the quadratic formula. It covers topics like the circulatory system, inertia, and the concept that for every action, there is an equal and opposite reaction.
+[2025-11-13 22:58:31] [INFO] [rag_pipeline.py:<module>] - [Output] sources: ['sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf']
+[2025-11-13 23:12:20] [INFO] [rag_pipeline.py:<module>] - [Output]: Generated sample PDF at sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-13 23:12:53] [INFO] [rag_pipeline.py:<module>] - [Output]: loaded 5 documents
+[2025-11-13 23:12:53] [INFO] [rag_pipeline.py:<module>] - [Output]: created 22 chunks
+[2025-11-13 23:12:53] [INFO] [rag_pipeline.py:<module>] - [Output]: vector store created: True
+[2025-11-13 23:12:53] [INFO] [rag_pipeline.py:<module>] - [Output] answer: This PDF appears to be a collection of notes on biology (human anatomy) and physics, specifically focusing on Newton's laws and mathematical concepts such as factorization and the quadratic formula. It covers topics like the circulatory system, inertia, and the concept that every action has an equal and opposite reaction.
+[2025-11-13 23:12:53] [INFO] [rag_pipeline.py:<module>] - [Output] sources: ['sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'sample_pdf_files/Physics_Math_Biology_Chemistry.pdf']
+[2025-11-13 23:50:48] [INFO] [rag_pipeline.py:<module>] - [Output]: Generated sample PDF at app/backend/sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-13 23:51:20] [INFO] [rag_pipeline.py:<module>] - [Output]: loaded 5 documents
+[2025-11-13 23:51:20] [INFO] [rag_pipeline.py:<module>] - [Output]: created 22 chunks
+[2025-11-13 23:51:20] [INFO] [rag_pipeline.py:<module>] - [Output]: vector store created: True
+[2025-11-13 23:51:20] [INFO] [rag_pipeline.py:<module>] - [Output] answer: This PDF appears to be a collection of notes on biology (human anatomy) and physics, specifically focusing on Newton's laws and mathematical concepts such as factorization and the quadratic formula. It covers topics like the circulatory system, inertia, and the concept that every action has an equal and opposite reaction.
+[2025-11-13 23:51:20] [INFO] [rag_pipeline.py:<module>] - [Output] sources: ['app/backend/sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'app/backend/sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'app/backend/sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'app/backend/sample_pdf_files/Physics_Math_Biology_Chemistry.pdf']
+[2025-11-13 23:51:40] [INFO] [rag_pipeline.py:<module>] - [Output]: Generated sample PDF at app/backend/sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-13 23:52:19] [INFO] [rag_pipeline.py:<module>] - [Output]: Generated sample PDF at app/backend/sample_pdf_files/Physics_Math_Biology_Chemistry.pdf
+[2025-11-13 23:53:26] [INFO] [rag_pipeline.py:<module>] - [Output]: loaded 5 documents
+[2025-11-13 23:53:26] [INFO] [rag_pipeline.py:<module>] - [Output]: created 4 chunks
+[2025-11-13 23:53:26] [INFO] [rag_pipeline.py:<module>] - [Output]: vector store created: True
+[2025-11-13 23:53:26] [INFO] [rag_pipeline.py:<module>] - [Output] answer: This PDF appears to be a collection of notes on various subjects, including physics, mathematics, biology, and chemistry. The physics section covers Newton's laws, the mathematics section covers basic algebra concepts such as linear equations, quadratic equations, and factorization, the biology section provides an overview of the human anatomy, specifically the circulatory, respiratory, and nervous systems, and the chemistry section explains the different states of matter (solid, liquid, gas, and plasma).
+[2025-11-13 23:53:26] [INFO] [rag_pipeline.py:<module>] - [Output] sources: ['app/backend/sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'app/backend/sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'app/backend/sample_pdf_files/Physics_Math_Biology_Chemistry.pdf', 'app/backend/sample_pdf_files/Physics_Math_Biology_Chemistry.pdf']
+[2025-11-14 14:53:02] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: sample_essay.pdf
+[2025-11-14 14:53:03] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-14 14:54:47] [ERROR] [generate_evaluation_node.py:generate_evaluation_node] - Error during essay evaluation: [31m'str' object has no attribute 'get'[0m
+Traceback (most recent call last):
+  File "/Users/hari/Documents/Gen_AI/edufusion-ai/app/backend/core/essay_grading_system/generate_evaluation_node.py", line 50, in generate_evaluation_node
+    f"Evaluation generated successfully. Feedback length: {Color.GREEN}{len(evaluation.get('feedback', ''))}{Color.RESET} characters"
+AttributeError: 'str' object has no attribute 'get'
+[2025-11-14 14:54:47] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Evaluation: {}
+[2025-11-14 14:54:47] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Summary: Scores: None Feedback: None
+[2025-11-14 14:55:41] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: app/backend/sample_pdf_files/sample_essay.pdf
+[2025-11-14 14:55:42] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-14 14:57:31] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: app/backend/sample_pdf_files/sample_essay.pdf
+[2025-11-14 14:57:32] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-14 21:14:36] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: app/backend/sample_pdf_files/sample_essay.pdf
+[2025-11-14 21:14:37] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-14 21:14:37] [ERROR] [generate_evaluation_node.py:generate_evaluation_node] - Error during essay evaluation: [31m'Input to PromptTemplate is missing variables {\'\\n  "scores"\'}.  Expected: [\'\\n  "scores"\', \'essay_text\', \'rubric\'] Received: [\'essay_text\', \'rubric\']\nNote: if you intended {\n  "scores"} to be part of the string and not a variable, please escape it with double curly braces like: \'{{\n  "scores"}}\'.\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '[0m
+Traceback (most recent call last):
+  File "/Users/hari/Documents/Gen_AI/edufusion-ai/app/backend/core/essay_grading_system/generate_evaluation_node.py", line 50, in generate_evaluation_node
+    result_text = chain.invoke({"essay_text": essay_text, "rubric": rubric})
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 3244, in invoke
+    input_ = context.run(step.invoke, input_, config, **kwargs)
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/langchain_core/prompts/base.py", line 214, in invoke
+    return self._call_with_config(
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 2092, in _call_with_config
+    context.run(
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/langchain_core/runnables/config.py", line 430, in call_func_with_variable_args
+    return func(input, **kwargs)  # type: ignore[call-arg]
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/langchain_core/prompts/base.py", line 187, in _format_prompt_with_error_handling
+    inner_input_ = self._validate_input(inner_input)
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/langchain_core/prompts/base.py", line 181, in _validate_input
+    raise KeyError(
+KeyError: 'Input to PromptTemplate is missing variables {\'\\n  "scores"\'}.  Expected: [\'\\n  "scores"\', \'essay_text\', \'rubric\'] Received: [\'essay_text\', \'rubric\']\nNote: if you intended {\n  "scores"} to be part of the string and not a variable, please escape it with double curly braces like: \'{{\n  "scores"}}\'.\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '
+[2025-11-14 21:14:37] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Evaluation: {'scores': {}, 'feedback': ''}
+[2025-11-14 21:14:37] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Summary: Scores: {} Feedback: 
+[2025-11-14 21:15:56] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: app/backend/sample_pdf_files/sample_essay.pdf
+[2025-11-14 21:15:57] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-14 21:16:55] [ERROR] [generate_evaluation_node.py:generate_evaluation_node] - [31mInvalid JSON received from LLM. Raw output saved.[0m
+[2025-11-14 21:16:55] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluation generated. Feedback length: [32m0[0m characters
+[2025-11-14 21:16:55] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Evaluation: {'scores': {}, 'feedback': ''}
+[2025-11-14 21:16:55] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Summary: Scores: {} Feedback: 
+[2025-11-14 21:18:30] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: app/backend/sample_pdf_files/sample_essay.pdf
+[2025-11-14 21:19:44] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: app/backend/sample_pdf_files/sample_essay.pdf
+[2025-11-14 21:19:44] [INFO] [chunk_essay_node.py:chunk_essay_node] - Chunking complete: created [32m2[0m chunks
+[2025-11-14 21:19:45] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-14 21:20:04] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: app/backend/sample_pdf_files/sample_essay.pdf
+[2025-11-14 21:20:04] [INFO] [chunk_essay_node.py:chunk_essay_node] - Chunking complete: created [32m3[0m chunks
+[2025-11-14 21:20:06] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-14 21:21:02] [ERROR] [generate_evaluation_node.py:generate_evaluation_node] - [31mInvalid JSON received from LLM. Raw output saved.[0m
+[2025-11-14 21:21:02] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluation generated. Feedback length: [32m0[0m characters
+[2025-11-14 21:21:02] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Evaluation: {'scores': {}, 'feedback': ''}
+[2025-11-14 21:21:02] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Summary: Scores: {} Feedback: 
+[2025-11-14 21:21:32] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: app/backend/sample_pdf_files/sample_essay.pdf
+[2025-11-14 21:21:32] [INFO] [chunk_essay_node.py:chunk_essay_node] - Chunking complete: created [32m3[0m chunks
+[2025-11-14 21:21:33] [INFO] [embed_essay_node.py:embed_essay_node] - Vectorstore created successfully. Index size: [32m3[0m vectors
+[2025-11-14 21:21:33] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-14 21:30:02] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: app/backend/sample_pdf_files/sample_essay.pdf
+[2025-11-14 21:30:02] [INFO] [chunk_essay_node.py:chunk_essay_node] - Chunking complete: created [32m3[0m chunks
+[2025-11-14 21:30:03] [INFO] [embed_essay_node.py:embed_essay_node] - Vectorstore created successfully. Index size: [32m3[0m vectors
+[2025-11-14 21:30:03] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-14 21:30:03] [ERROR] [generate_evaluation_node.py:generate_evaluation_node] - Error during essay evaluation: [31mThe api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable[0m
+Traceback (most recent call last):
+  File "/Users/hari/Documents/Gen_AI/edufusion-ai/app/backend/core/essay_grading_system/generate_evaluation_node.py", line 28, in generate_evaluation_node
+    llm = get_groq_llm(temperature=0.0)
+  File "/Users/hari/Documents/Gen_AI/edufusion-ai/app/backend/core/essay_grading_system/groq_llm.py", line 8, in get_groq_llm
+    return ChatGroq(
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/langchain_core/load/serializable.py", line 115, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/pydantic/main.py", line 214, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/langchain_groq/chat_models.py", line 405, in validate_environment
+    self.client = groq.Groq(
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/groq/_client.py", line 79, in __init__
+    raise GroqError(
+groq.GroqError: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable
+[2025-11-14 21:30:03] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Evaluation: {'scores': {}, 'feedback': ''}
+[2025-11-14 21:30:03] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Summary: Scores: {} Feedback: 
+[2025-11-14 21:31:03] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: app/backend/sample_pdf_files/sample_essay.pdf
+[2025-11-14 21:31:03] [INFO] [chunk_essay_node.py:chunk_essay_node] - Chunking complete: created [32m3[0m chunks
+[2025-11-14 21:31:04] [INFO] [embed_essay_node.py:embed_essay_node] - Vectorstore created successfully. Index size: [32m3[0m vectors
+[2025-11-14 21:31:04] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-14 21:31:04] [ERROR] [generate_evaluation_node.py:generate_evaluation_node] - Error during essay evaluation: [31mThe api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable[0m
+Traceback (most recent call last):
+  File "/Users/hari/Documents/Gen_AI/edufusion-ai/app/backend/core/essay_grading_system/generate_evaluation_node.py", line 28, in generate_evaluation_node
+    llm = get_groq_llm(temperature=0.0)
+  File "/Users/hari/Documents/Gen_AI/edufusion-ai/app/backend/core/essay_grading_system/groq_llm.py", line 8, in get_groq_llm
+    return ChatGroq(
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/langchain_core/load/serializable.py", line 115, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/pydantic/main.py", line 214, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/langchain_groq/chat_models.py", line 405, in validate_environment
+    self.client = groq.Groq(
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/groq/_client.py", line 79, in __init__
+    raise GroqError(
+groq.GroqError: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable
+[2025-11-14 21:31:04] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Evaluation: {'scores': {}, 'feedback': ''}
+[2025-11-14 21:31:04] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Summary: Scores: {} Feedback: 
+[2025-11-14 21:32:08] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: app/backend/sample_pdf_files/sample_essay.pdf
+[2025-11-14 21:32:08] [INFO] [chunk_essay_node.py:chunk_essay_node] - Chunking complete: created [32m3[0m chunks
+[2025-11-14 21:32:08] [INFO] [embed_essay_node.py:embed_essay_node] - Vectorstore created successfully. Index size: [32m3[0m vectors
+[2025-11-14 21:32:08] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-14 21:32:09] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluation generated. Feedback length: [32m356[0m characters
+[2025-11-14 21:32:09] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Evaluation: {'scores': {'Grammar': 8, 'Clarity': 6, 'Structure': 7, 'Originality': 4, 'Evidence': 5}, 'feedback': 'The essay provides a clear overview of various scientific concepts, but lacks depth and supporting evidence. The structure is generally sound, but could benefit from more transitions between sections. Grammar and punctuation are mostly correct, but there are some minor errors. Originality is limited, as the concepts are well-established and widely known.'}
+[2025-11-14 21:32:09] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Summary: Scores: {'Grammar': 8, 'Clarity': 6, 'Structure': 7, 'Originality': 4, 'Evidence': 5} Feedback: The essay provides a clear overview of various scientific concepts, but lacks depth and supporting evidence. The structure is generally sound, but could benefit from more transitions between sections. Grammar and punctuation are mostly correct, but there are some minor errors. Originality is limited, as the concepts are well-established and widely known.
+[2025-11-14 21:34:52] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: app/backend/sample_pdf_files/sample_essay.pdf
+[2025-11-14 21:34:52] [INFO] [chunk_essay_node.py:chunk_essay_node] - Chunking complete: created [32m3[0m chunks
+[2025-11-14 21:34:52] [INFO] [embed_essay_node.py:embed_essay_node] - Vectorstore created successfully. Index size: [32m3[0m vectors
+[2025-11-14 21:34:52] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-14 21:34:54] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluation generated. Feedback length: [32m356[0m characters
+[2025-11-14 23:31:43] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: app/backend/sample_pdf_files/sample_essay.pdf
+[2025-11-14 23:31:43] [INFO] [chunk_essay_node.py:chunk_essay_node] - Chunking complete: created [32m3[0m chunks
+[2025-11-14 23:31:45] [INFO] [embed_essay_node.py:embed_essay_node] - Vectorstore created successfully. Index size: [32m3[0m vectors
+[2025-11-14 23:31:45] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-14 23:31:46] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluation generated. Feedback length: [32m356[0m characters
+[2025-11-15 00:12:45] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: backend/sample_pdf_files/sample_essay.pdf
+[2025-11-15 00:12:45] [INFO] [chunk_essay_node.py:chunk_essay_node] - Chunking complete: created [32m3[0m chunks
+[2025-11-15 00:12:47] [INFO] [embed_essay_node.py:embed_essay_node] - Vectorstore created successfully. Index size: [32m3[0m vectors
+[2025-11-15 00:12:47] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-15 00:12:47] [ERROR] [generate_evaluation_node.py:generate_evaluation_node] - Error during essay evaluation: [31mThe api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable[0m
+Traceback (most recent call last):
+  File "/Users/hari/Documents/Gen_AI/edufusion-ai/app/backend/core/essay_grading_system/generate_evaluation_node.py", line 28, in generate_evaluation_node
+    llm = get_groq_llm(temperature=0.0)
+  File "/Users/hari/Documents/Gen_AI/edufusion-ai/app/backend/core/essay_grading_system/groq_llm.py", line 9, in get_groq_llm
+    return ChatGroq(
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/langchain_core/load/serializable.py", line 115, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/pydantic/main.py", line 214, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/langchain_groq/chat_models.py", line 405, in validate_environment
+    self.client = groq.Groq(
+  File "/Users/hari/miniconda3/envs/edufusion/lib/python3.10/site-packages/groq/_client.py", line 79, in __init__
+    raise GroqError(
+groq.GroqError: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable
+[2025-11-15 00:14:51] [INFO] [essay_grading_pipeline.py:<module>] - [Output] Sample essay created at: backend/sample_pdf_files/sample_essay.pdf
+[2025-11-15 00:14:52] [INFO] [chunk_essay_node.py:chunk_essay_node] - Chunking complete: created [32m3[0m chunks
+[2025-11-15 00:14:52] [INFO] [embed_essay_node.py:embed_essay_node] - Vectorstore created successfully. Index size: [32m3[0m vectors
+[2025-11-15 00:14:52] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m1245[0m characters
+[2025-11-15 00:14:53] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluation generated. Feedback length: [32m356[0m characters
+[2025-11-15 00:45:52] [INFO] [chunk_essay_node.py:chunk_essay_node] - Chunking complete: created [32m7[0m chunks
+[2025-11-15 00:45:53] [INFO] [embed_essay_node.py:embed_essay_node] - Vectorstore created successfully. Index size: [32m7[0m vectors
+[2025-11-15 00:45:53] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m3575[0m characters
+[2025-11-15 00:45:54] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluation generated. Feedback length: [32m620[0m characters
+[2025-11-15 01:15:14] [INFO] [chunk_essay_node.py:chunk_essay_node] - Chunking complete: created [32m20[0m chunks
+[2025-11-15 01:15:17] [INFO] [embed_essay_node.py:embed_essay_node] - Vectorstore created successfully. Index size: [32m20[0m vectors
+[2025-11-15 01:15:17] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m10222[0m characters
+[2025-11-15 01:15:18] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluation generated. Feedback length: [32m430[0m characters
+[2025-11-15 01:34:21] [INFO] [chunk_essay_node.py:chunk_essay_node] - Chunking complete: created [32m7[0m chunks
+[2025-11-15 01:34:22] [INFO] [embed_essay_node.py:embed_essay_node] - Vectorstore created successfully. Index size: [32m7[0m vectors
+[2025-11-15 01:34:22] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluating essay of length [32m3575[0m characters
+[2025-11-15 01:34:23] [INFO] [generate_evaluation_node.py:generate_evaluation_node] - Evaluation generated. Feedback length: [32m620[0m characters
